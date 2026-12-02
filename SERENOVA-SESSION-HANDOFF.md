@@ -3,7 +3,19 @@
 > **Always read this first. Then read the repo docs before touching any code.**
 > **Two-machine setup (desktop + laptop) share this memory repo via git — read
 > `SERENOVA-MACHINE-SYNC.md` (same folder) before starting so the two sessions don't collide.**
-> Last Updated: 2026-11-25T17:10 EDT
+> Last Updated: 2026-12-02T08:00 EDT
+
+---
+
+## 🔝 TOP BRIEF 2026-12-02 — read FIRST (Base44 EXIT is the standing top priority; supersedes the 2026-11-25 briefs for status)
+
+> **LIVE = SerenovaHub `0.8.0926`** (both hosts, bundle `index-D0c3V_yR.js`). App repo `phase-0f`, decisions log v2.405–v2.420, build phases v2.171 (new "Base44 EXIT SPRINT" table at the top), plans in `docs/exit/`.
+> **Owner priority (2026-12-01): get off Base44** (it blocked API keys; the replacement plan was $640/month). Rules: no new Base44 functions/entities, entities frozen, Supabase-first, **every production step needs the owner's explicit go-ahead**, each move is a `data_sources` row with a one-line rollback.
+> **Flipped to Supabase and tested live this session:** `builtins_email` (Resend, sender `noreply@notifications.serenovahub.com`), `edge_flights` (verify-flight, process-ai-extracted-flights), `builtins_ai` (Anthropic: Haiku 5.5 lookups, Sonnet 5.5 PDFs; key is user-linked in a new `SerenovaHub` workspace, $20 prepaid, no spend limit yet), `edge_stripe`. Still base44: `builtins_files`, `staged_auth` and every data domain except roster/advance_items.
+> **Lessons from the AI flip:** Sonnet 5.5 rejects forced `tool_choice` (use `auto`); new uploads live on `media.base44.com` (added to the fetch allowlist); `builtin_usage_log` is the place to read why a call failed.
+> **Dropdown fix:** the artist menu now trusts Supabase assignments when known (Layout.jsx). **Dark-mode AI Enhanced box fixed** (0.8.0926).
+> **Next:** (1) copy Base44 files to Storage + flip `builtins_files`; (2) apply travel/venues/setlists migrations + schedule `B`/`C`, wire the seams, backfill, flip domain by domain, owner tests each; (3) event_header flip (needs eventHydration uuid support); (4) identity + `staged_auth` flip (needs two test phone numbers); (5) port the ~65 remaining functions and any hidden automations; (6) hosting cutover. Owner to-dos: check Base44 dashboard for hidden automations/scheduled tasks, say what `GITHUB_TOKEN` is for, set an Anthropic spend limit after watching usage, test the event PDF import once, confirm passwords/Google stay beside code login.
+> **Deploy recipe unchanged** (decisions log v2.402): bump `src/version.js` → `npx eslint src` → build → hold `base44/entities` aside → `site deploy` → restore → verify the bundle hash on both hosts. Supabase functions: CLI with `--no-verify-jwt --yes`, never the MCP tool.
 
 ---
 
