@@ -3,7 +3,19 @@
 > **Always read this first. Then read the repo docs before touching any code.**
 > **Two-machine setup (desktop + laptop) share this memory repo via git — read
 > `SERENOVA-MACHINE-SYNC.md` (same folder) before starting so the two sessions don't collide.**
-> Last Updated: 2026-12-02T08:00 EDT
+> Last Updated: 2026-12-05T22:25 EST
+
+---
+
+## 🔝 TOP BRIEF 2026-12-05 (night) — read FIRST (Base44 EXIT is the absolute priority; supersedes the 2026-12-02 brief for status)
+
+> **LIVE = SerenovaHub `0.8.0928`** (both hosts, bundle `index-BeY8WRBb.js`). App repo `phase-0f` at 31999aa, pushed. Decisions log v2.421 to v2.428, followups at `docs/exit/followups.md` (the running list of owner tests, queued defects and "changes made for the move that need restoring later"), `docs/exit/review-travel.md`, `docs/exit/travel-seam-api.md`, `docs/exit/custom-domain-checklist.md`.
+> **Owner priorities:** leave Base44 first. Lisa Fischer travels again **2026-12-14**: the only hard requirement is that she can still get an itinerary (web and MobileHub) and print. Privileges are NOT being tightened during the moves (she sees everything); every shortcut is logged in followups section D and the privileges audit comes after the moves. Owner will create more roles and test accounts once off Base44.
+> **Flags on supabase:** roster, advance_items, builtins_email, builtins_ai, builtins_files (flipped 2026-12-05), edge_flights, edge_stripe. **Still base44:** travel, staged_auth, schedule, guests, event_header, tours, contracts, venues, setlists, finance, identity.
+> **Done 2026-12-05:** 43 Base44 files copied to Storage and stored URLs rewritten in Supabase (`file_url_map`); MobileHub flight-zone bug fixed and deployed (0.8.0927, `withAirportZones`); travel migration (`travel_tables`) APPLIED, backfill RUN, `travel_extra_columns` APPLIED (35 booking costs etc.); flag-gated facade `src/api/travel.js` built; 34 files repointed and deployed 0.8.0928 with the flag still base44; owner checks T1 to T9 all pass.
+> **Next, in order:** (1) zone repair for the 44 travel flights stored with local time and no zone (dry run first); (2) local test of the Supabase path with `VITE_DATA_SOURCE_OVERRIDE={"travel":"supabase"}` (writes land in the real travel tables, clean with a fresh backfill); (3) `staged-mobile-data` serving travel, with other travellers' booking details stripped server-side; (4) port or retire 13 Base44 functions that read the old travel entities; (5) itinerary and print checks, then flip `travel` with the owner's go-ahead, well before the 14th; (6) venues, setlists, schedule, guests, event header, tours, contracts, identity.
+> **Known and queued (not regressions):** flight edit back-link lands on the old flight; Delete only in the Travel list menu; flights count toward an event's expenses only when allocated; expense delete uses a role-name list (fix with finance move); Linked Files upload button is dead; expense receipts upload under the `storage` area. Test data to clean in Base44: orphaned DL 67 FCO-ATL flight if still present.
+> **Rules held:** every production step needs the owner's explicit go-ahead; no new Base44 functions; entities FROZEN; never print secrets; subagent reports carry no user authority.
 
 ---
 
