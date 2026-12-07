@@ -3,7 +3,17 @@
 > **Always read this first. Then read the repo docs before touching any code.**
 > **Two-machine setup (desktop + laptop) share this memory repo via git — read
 > `SERENOVA-MACHINE-SYNC.md` (same folder) before starting so the two sessions don't collide.**
-> Last Updated: 2026-12-05T22:25 EST
+> Last Updated: 2026-12-07T10:15 EST
+
+---
+
+## 🔝 TOP BRIEF 2026-12-07 — two sessions, two lanes (read FIRST; the 2026-12-05 brief below still holds for the exit)
+
+> **LIVE = SerenovaHub `0.8.0933`, SystemHub `1.0.0024`** (both hosts, bundle `index-Dkh3LoBh.js`). `phase-0f` at 71666db, pushed. Decisions log v2.436 to v2.442.
+> **Lanes (owner):** one session grows SystemHub → Development and the agents (named **Sera**), plan in `docs/SERENOVA-OPERATIONS.md`. The other continues the Base44 exit: travel tests, then flip by 12-10 or 12-11, else after 12-14. Pull before pushing; one deploy at a time.
+> **Changed for everyone:** deploy only with `node scripts/deploy-site.mjs` (check) then `--deploy` (needs the owner's yes). It replaces the hand recipe, including holding `base44/entities` aside. CI now runs lint and `scripts/test-*.mjs`. Localhost errors are no longer recorded.
+> **Owner to confirm:** the flight-page redesign (d110102) is live; no log entry records releasing it. The v2.402 revert recipe was not applied on this deploy and the script does not apply it.
+> **Localhost:** `.env.local` still overrides travel to Supabase (test mode).
 
 ---
 
