@@ -14,6 +14,7 @@
 > **Changed for everyone:** deploy only with `node scripts/deploy-site.mjs` (check) then `--deploy` (needs the owner's yes). It replaces the hand recipe, including holding `base44/entities` aside. CI now runs lint and `scripts/test-*.mjs`. Localhost errors are no longer recorded.
 > **Owner to confirm:** the flight-page redesign (d110102) is live; no log entry records releasing it. The v2.402 revert recipe was not applied on this deploy and the script does not apply it.
 > **Localhost:** `.env.local` still overrides travel to Supabase (test mode).
+> **Development tab / Sera lane PAUSED (2026-12-07):** plan in `docs/SERA-BUILD-PLAN.md` (`phase-0f` 3cefd63), proposed, step 1 not started.
 
 ---
 
